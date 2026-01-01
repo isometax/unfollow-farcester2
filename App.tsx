@@ -94,7 +94,7 @@ const UserCard: React.FC<{
   return (
     <div className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col transition-all hover:shadow-md">
       <div className="flex items-start gap-3 mb-3">
-        <img src={user.pfpUrl} alt={user.username} className="w-12 h-12 rounded-full border border-purple-50) flex-shrink-0" />
+        <img src={user.pfpUrl} alt={user.username} className="w-12 h-12 rounded-full border border-purple-50 flex-shrink-0" />
         <div className="flex-1 min-w-0">
           <h4 className="font-bold text-gray-900 truncate text-sm">@{user.username}</h4>
           <p className="text-[10px] text-gray-400">{user.followerCount} followers</p>
